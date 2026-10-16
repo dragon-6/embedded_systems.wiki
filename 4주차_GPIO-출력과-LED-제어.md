@@ -96,6 +96,8 @@ finally:
     led.close() # 리소스 반환
 ```
 
+Uploading IMG_3509.mp4…
+
 
 ## 3.2 반복 점멸 및 상태 패턴 제어
 ### 1. for 반복문을 이용한 점멸 제어
@@ -128,6 +130,7 @@ finally:
     led.close()
 ```
 
+https://github.com/user-attachments/assets/6474e8a4-8c40-46e2-bbe6-07046605aa43
 
 
 ### 2. 시스템 상태 패턴 제어 (blink 함수 활용)
@@ -177,6 +180,9 @@ finally:
     led.close()
 ```
 
+https://github.com/user-attachments/assets/f178467d-c3d0-42b8-9cf7-bd4ce8bfb1fd
+
+
 ## 3.3 PWM을 이용한 밝기 제어 코드
 * PWM(Pulse Width Modulation)은 실제 아날로그 전압 출력이 아니며, HIGH와 LOW를 매우 빠르게 반복하여 그 '비율(듀티비)'로 평균 밝기를 조절합니다. 
 
@@ -214,6 +220,10 @@ finally:
     print("프로그램 종료: PWM LED 리소스를 정리합니다.")
     led.close()
 ```
+
+https://github.com/user-attachments/assets/feb5894f-02ed-44a8-993f-57ff2111eac4
+
+
 ***
 
 ## 4. 트러블슈팅 및 문제 해결 플로우
