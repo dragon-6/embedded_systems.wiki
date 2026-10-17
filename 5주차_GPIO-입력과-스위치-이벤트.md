@@ -27,6 +27,8 @@ button.wait_for_press()         #눌림 상태가 될 때까지 대기
 print("버튼이 눌렸습니다.")         #대기 종료 후 실행
 button.close()                  # 사용한 GPIO 자원 반환
 ```
+https://github.com/user-attachments/assets/aa40521a-5b8b-45d7-9c5a-141de709de81
+
 
 ## 폴링(Polling) 방식의 상태 모니터(02_polling.py)
 * while True 루프를 통해 sleep(0.1) 초마다 버튼의 현재 상태를 지속적으로 읽어옵니다. 버튼을 누르고 있는 동안 동일한 메시지가 반복 출력됩니다.
@@ -44,6 +46,8 @@ try:                            #실행 후에는 finally에서 자원 정리
 finally:                        # Ctrl+C 등으로 벗어나도 정리
     button.close()              # GPIO 자원 반환
 ```
+https://github.com/user-attachments/assets/c765a5c9-af68-4929-acff-004c88627b3b
+
 
 ## 이벤트 기반 처리(03_event_pressed.py)
 * 엣지(전압의 변화)가 발생한 순간에만 반응하여 즉시 등록된 콜백 함수를 실행합니다. 상태를 계속 감시할 필요가 없어 효율적입니다.  
@@ -61,6 +65,8 @@ try:
 finally:                            #종료 시 자원 정리
     button.close()                  #GPIO 자원 반환
 ```
+https://github.com/user-attachments/assets/2c14e899-7681-47af-bba1-a4de0c2f5bd8
+
 
 ## 입력과 출력 직접 제어(04_event_press_release.py)
 * GPIO17 버튼 이벤트에 맞춰 GPIO18 LED의 제어 메서드(led.on, led.off)를 괄호 없이 직접 등록하여 한 쌍으로 묶어 제어합니다.  
@@ -79,6 +85,8 @@ finally:                            #종료 시 LED를 끄고 자원 정리
     button.close()                  #입력 GPIO 자원 반환
     led.close()                     #출력 GPIO 자원 반환
 ```
+https://github.com/user-attachments/assets/06cac2ba-422f-482b-bc65-6e8c3b0baecd
+
 
 ## 상태 전환(05_button_led_control.py)
 * 버튼을 한 번 누를 때마다 LED가 켜지고 꺼짐을 반복합니다. 이 실험을 통해 스위치의 바운스 현상을 관찰하고 해결할 수 있습니다. 
@@ -100,6 +108,8 @@ finally:                            #종료 시 자원 정리
     button.close()                  # 입력 GPIO 자원 반환
     led.close()                     # 출력 GPIO 자원 반환
 ```
+https://github.com/user-attachments/assets/24719f6e-8ffd-45bf-9a8f-9b5c6c515b62
+
 
 ## 디바운싱 및 확장 입력(06_led_toggle.py)
 * bounce_time을 통해 물리적 스위치의 짧은 흔들림(바운스)을 필터링하고, hold_time을 사용하여 지정한 시간(2.0초) 이상 버튼을 유지했을 때만 다른 콜백이 실행되도록 합니다.
