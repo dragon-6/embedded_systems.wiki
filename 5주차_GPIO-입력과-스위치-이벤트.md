@@ -132,6 +132,8 @@ try:
 finally:                                #종료 시 자원 정리
     button.close()                      #GPIO 자원 반환
 ```
+https://github.com/user-attachments/assets/33e1b00c-78ca-4019-8619-f93ecaefd691
+
 
 ## 디바운싱과 카운트 누적(07_button_debounce.py)
 * bounce_time을 적용하여 스위치의 기계적 튀는 현상(바운스)을 필터링하고, 버튼이 눌릴 때마다 전역 변수(global count)를 1씩 증가시키는 코드입니다.
@@ -188,6 +190,8 @@ try:
 finally:                                #종료 시 자원 정리
     button.close()                      #GPIO 자원 반환
 ```
+Uploading IMG_3534.mov…
+
 
 ***
 
