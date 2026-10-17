@@ -190,7 +190,7 @@ try:
 finally:                                #종료 시 자원 정리
     button.close()                      #GPIO 자원 반환
 ```
-Uploading IMG_3534.mov…
+https://github.com/user-attachments/assets/ad47956d-77d7-4930-b184-423b1707465c
 
 
 ***
