@@ -169,7 +169,7 @@ display = adafruit_ssd1306.SSD1306_I2C( # OLED 출력 객체
 #다음 장의 반복 코드를 같은 파일에서 이 아래에 연결
 ```
 
-## 8.5
+## 8.5 반복 측정 및 오류 표시
 ```
 try: #바깥 try: 반복 종료 시 finally로 이동
     while True: #측정·검증·표시 반복
@@ -192,7 +192,10 @@ try: #바깥 try: 반복 종료 시 finally로 이동
 finally: #Ctrl+C 등으로 반복 종료 시 실행
     display.fill(0); display.show(); sensor.exit() #화면 지우기·센서 정리
 ```
+# 9. 오류 해결 절차
+<img width="529" height="237" alt="스크린샷 2026-10-24 오후 9 48 54" src="https://github.com/user-attachments/assets/583a2ebf-9698-431e-b81b-38b1aed431e3" />
 
-
+## 9.1 디버깅 순서
+* 화면이 켜지지 않을 때는 하드웨어(전원 및 신호선 배선 상태), 운영체제(I²C 활성화 및 탐색 주소), 코드(해상도 및 주소 설정 일치) 순으로 전체 경로를 좁혀가며 검증합니다.  
 
 
