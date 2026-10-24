@@ -1,3 +1,7 @@
+# 수-암 전선이 4줄 밖에 없어서 실습영상은 다음주에 올리도록 하겠습니다. 
+
+***
+
 # 1. 센서와 데이터 측정의 이해
 <img width="1254" height="278" alt="스크린샷 2026-10-23 오후 9 46 20" src="https://github.com/user-attachments/assets/2728c95c-61f9-46ae-8f49-1a96873ed0bf" />
 
