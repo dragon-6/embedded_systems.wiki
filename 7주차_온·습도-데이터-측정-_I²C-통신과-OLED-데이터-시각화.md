@@ -36,6 +36,8 @@ print(f"습도: {humidity:.1f} %RH")          #값과 단위를 함께 출력
 sensor.exit()                              #정상 실행 경로의 센서 자원 정리
 ```
 ## 3.2 반복 측정
+<img width="400" alt="스크린샷 2026-11-07 오후 9 23 38" src="https://github.com/user-attachments/assets/fd26cbcb-b77f-4fe7-9049-266f1f7224d0" />
+
 * 2초 간격으로 10회 반복 측정하여 실제 측정값의 변화를 관찰합니다.
 ```
 import time                                     #측정 사이 대기
