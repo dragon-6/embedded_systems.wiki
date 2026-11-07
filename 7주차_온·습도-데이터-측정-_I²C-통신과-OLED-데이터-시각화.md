@@ -161,6 +161,9 @@ display.show() #완성한 화면 전송
 ```
 
 ## 8.4 센서 통합 초기화
+<img width="400" alt="IMG_3808" src="https://github.com/user-attachments/assets/4fec5221-0c6f-461e-873f-c6b3abaf5716" />
+<img width="400" alt="IMG_3809" src="https://github.com/user-attachments/assets/ca9ac3e0-a945-44a0-9050-40db2aac3f5a" />
+
 ```
 import time #반복 측정 사이 대기
 import board #GPIO-I²C 핀 이름
@@ -178,8 +181,8 @@ display = adafruit_ssd1306.SSD1306_I2C( # OLED 출력 객체
 ```
 
 ## 8.5 반복 측정 및 오류 표시
-<img width="400" alt="IMG_3808" src="https://github.com/user-attachments/assets/4fec5221-0c6f-461e-873f-c6b3abaf5716" />
-<img width="400" alt="IMG_3809" src="https://github.com/user-attachments/assets/ca9ac3e0-a945-44a0-9050-40db2aac3f5a" />
+<img width="400" alt="IMG_3813" src="https://github.com/user-attachments/assets/d65fe4f1-386c-44b7-bec6-3589bfac9135" />
+<img width="400" alt="IMG_3814" src="https://github.com/user-attachments/assets/a0b55819-eb08-4537-b229-51716f542696" />
 
 ```
 try: #바깥 try: 반복 종료 시 finally로 이동
