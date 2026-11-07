@@ -14,6 +14,8 @@
 # 2. 센서 배선 및 안전 점검
 <img width="1178" height="199" alt="스크린샷 2026-10-23 오후 9 48 58" src="https://github.com/user-attachments/assets/791229da-374e-45a2-b86a-0da5a0cf075a" />
 
+<img width="800"  alt="IMG_3805" src="https://github.com/user-attachments/assets/ba10aea5-1938-4b9f-9969-022c69e78825" />
+
 * **3핀 연결:** 센서의 VCC(전원), DATA(측정 데이터 신호), GND(기준 전위)를 정확히 구분하여 연결해야 통신이 안정적입니다.   
 
 * **안전 주의:** 허용 전압을 반드시 준수해야 하며, DATA 핀에 5V를 연결하는 것은 엄격히 금지됩니다.   
