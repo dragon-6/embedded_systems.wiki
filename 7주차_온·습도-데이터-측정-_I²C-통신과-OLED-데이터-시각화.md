@@ -178,6 +178,9 @@ display = adafruit_ssd1306.SSD1306_I2C( # OLED 출력 객체
 ```
 
 ## 8.5 반복 측정 및 오류 표시
+<img width="400" alt="IMG_3808" src="https://github.com/user-attachments/assets/4fec5221-0c6f-461e-873f-c6b3abaf5716" />
+<img width="400" alt="IMG_3809" src="https://github.com/user-attachments/assets/ca9ac3e0-a945-44a0-9050-40db2aac3f5a" />
+
 ```
 try: #바깥 try: 반복 종료 시 finally로 이동
     while True: #측정·검증·표시 반복
