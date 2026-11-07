@@ -62,6 +62,8 @@ for count in range(1, 11):                      #1부터 10까지 총 10회
 <img width="560" height="255" alt="스크린샷 2026-10-23 오후 9 54 58" src="https://github.com/user-attachments/assets/298ccd48-e9f4-438f-8c56-88d1fa311d2d" />
 
 ## 4.2 데이터 검증 및 예외 처리 적용 코드
+<img width="400" alt="스크린샷 2026-11-07 오후 9 25 49" src="https://github.com/user-attachments/assets/049447a9-35a5-41ce-86b6-aa95fb14e193" />
+
 * 측정 실패와 비정상적인 값을 사전에 걸러내고, 유효성 검사를 통과한 신뢰할 수 있는 데이터만 집계하는 구조입니다.   
 ```
 success = failure = 0                           #누적 집계 시 반복문 밖에서 초기화
